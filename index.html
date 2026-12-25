@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ernesto Torrijos — Portfolio</title>
+<meta name="description" content="Portfolio of Ernesto Torrijos — Advertising, Graphic Design, Art Direction & Spatial Concepts.">
+<link rel="stylesheet" href="src/bent-ribbon.css">
+</head>
+<body>
+<main class="page">
+  <p class="bg-name" aria-hidden="true" hidden>ERNESTO</p>
+  <p class="brand">Ernesto Torrijos <span class="copy">©</span>2026</p>
+  <div class="info">
+    <div class="list" id="list"></div>
+    <nav class="nav" aria-label="Main">
+      <a href="#" class="on" id="projects" aria-current="page">Projects</a>
+      <a href="#" id="about">About</a>
+      <a href="credits.html">Credits</a>
+      <a href="mailto:ernesto.torrijosrodriguez@gmail.com" class="mail">ernesto.torrijosrodriguez@gmail.com</a>
+    </nav>
+  </div>
+  <div class="ribbon" id="ribbon" tabindex="0" aria-label="Projects, drag or scroll to browse"></div>
+</main>
+<div class="dimg" aria-hidden="true"><img alt=""><video muted loop playsinline></video><canvas></canvas></div>
+<section class="dtext" aria-label="Project">
+  <button type="button" class="back"><svg viewBox="0 0 76 12" aria-hidden="true"><path d="M76 6H1.5M6.5 1 1.5 6l5 5" fill="none" stroke="currentColor" stroke-width="1"/></svg>Back</button>
+  <div class="ddesc">
+    <h2 id="dtitle"></h2>
+    <p id="dtext">Selected works across advertising, brand identity, poster design, packaging, and spatial installations.</p>
+    <p><a href="mailto:ernesto.torrijosrodriguez@gmail.com">ernesto.torrijosrodriguez@gmail.com</a></p>
+  </div>
+</section>
+<!-- "+" button bottom right: choose the ASCII version or the clean version -->
+<button type="button" class="plus" aria-label="Options" aria-expanded="false">+</button>
+<div class="opts" hidden><button type="button" data-a="1" aria-pressed="true">ASCII</button><button type="button" data-a="0" aria-pressed="false">No ASCII</button></div>
+<div class="cursor" aria-hidden="true"><span class="cursor-fill"></span><span class="cursor-label">View project</span></div>
+<script>
+  window.BENT_RIBBON = {
+    items: [
+      {
+        src: 'media/01.webp',
+        title: 'Should be',
+        text: 'Campaign concept for The Ordinary built around radical ingredient transparency in skincare. Stripping away exaggerated industry promises, minimalist street billboards frame daily skin care around one clear truth: caring for your skin should be ordinary.'
+      },
+      {
+        src: 'media/02.webp',
+        title: 'Adidas Freedom',
+        text: 'Print and outdoor advertising proposal for Adidas exploring the universal feeling that unites athletes across history: the freedom experienced in motion, where you alone set the limits of effort, sacrifice, and dedication.'
+      },
+      {
+        src: 'media/03.mp4',
+        poster: 'media/03.jpg',
+        title: 'Lluceru',
+        text: 'Public art and modular civic pavilion for the EDP Energía competition in Tineo, Asturias, co-designed with architect Adrián Molina Cano. Conceived as a versatile, illuminated gathering space uniting all generations around social and cultural life.'
+      },
+      {
+        src: 'media/04.webp',
+        title: 'Codorníu 125',
+        text: 'El Arte de Recordarte — commemorative poster for Codorníu’s 125th anniversary competition featuring Ars Collecta. Inspired by classical art, two generations share a toast that passes memories, celebration, and heritage forward through time.'
+      },
+      {
+        src: 'media/05.webp',
+        title: 'LEGO Halloween',
+        text: 'Halloween social media campaign for LEGO ("Sustos de muerte que te harán perder la cabeza"). An October calendar of expressive minifigure heads counts down to Halloween night, turning iconic brand pieces into playful seasonal storytelling.'
+      },
+      {
+        src: 'media/06.webp',
+        title: 'Youth Week',
+        text: 'Campaign and poster system for Arganda del Rey Youth Week (Enclave Joven), connecting young residents around digital culture, live music, cinema workshops, and gaming through vibrant intertwined lines across posters, apparel, and stage visuals.'
+      },
+      {
+        src: 'media/07.webp',
+        title: 'Bando Huerta 22',
+        text: 'First-prize winning official poster for Murcia’s Bando de la Huerta 2022, a Festival of International Tourist Interest. Designed as an April wall calendar counting down to Murcia’s iconic spring celebration across city MUPIs and storefronts.'
+      },
+      {
+        src: 'media/08.webp',
+        title: 'Tiki Drinks',
+        text: 'Brand identity and glass bottle packaging for Tiki Drinks Smoothiks, a natural fruit smoothie line in strawberry, mango, grape, and apple. Illustrated tiki characters bring bold energy, freshness, and eco-conscious fun without added sugar.'
+      },
+      {
+        src: 'media/09.webp',
+        title: 'MURAT',
+        text: 'Urban Modules for Atmospheric Water Harvesting, created for Madrid Design Festival with architect Adrián Molina Cano. Inspired by calla lilies, sculptural canopies capture rain and dew while providing nocturnal street lighting and shaded shelter.'
+      },
+      {
+        src: 'media/10.webp',
+        title: 'Semana Huerta',
+        text: 'Cuida lo que te cuida — institutional campaign and outdoor poster for Murcia City Council’s VII Semana de la Huerta. Fresh regional produce and bold typography bring Murcia’s agricultural heritage and gastronomy closer to younger audiences.'
+      }
+    ],
+    about: {
+      src: 'media/portrait.webp',
+      title: 'About',
+      text: "I'm Ernesto Torrijos, an Advertising & Public Relations graduate and creative designer based in Dublin. Merging strategy with visual craft, I turn communication challenges into memorable experiences across brand campaigns (Adidas, The Ordinary, Codorníu, LEGO), award-winning cultural posters (Bando de la Huerta, Arganda del Rey, Murcia), packaging (Tiki Drinks), and public space installations (Lluceru, MURAT)."
+    },
+    transition: 2,
+    ascii: true
+  };
+</script>
+<script src="src/bent-ribbon.js"></script>
+</body>
+</html>
